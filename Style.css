@@ -1,0 +1,146 @@
+/* título da tela de login */
+.login-box h1 {
+  color: white;
+  font-size: 30px;
+  transform: translateY(18px);
+}
+
+/* texto da tela de login */
+.login-box p {
+  color: white;
+  font-size: 17px;
+  text-align: center;
+  transform: translateY(22px);
+}
+
+/* estilo geral da página */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: lightblue;
+}
+
+/* caixa do login com imagem só nela */
+.login-box {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  /* joga tudo um pouco mais para baixo */
+  padding-top: 70px;
+  box-sizing: border-box;
+
+  /* imagem de fundo do login */
+  background-image: url("https://wallpapers.com/images/hd/the-beatleshippie-art-5laatfr0g1q7qn37.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* para a imagem do canto funcionar */
+  position: relative;
+  overflow: hidden;
+}
+
+/* caixa de leitura por cima da imagem */
+.login-box h1,
+.login-box p,
+.login-box input,
+.login-box button {
+  position: relative;
+  z-index: 1;
+}
+
+/* área principal do site */
+.site {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* fundo da home */
+  background-image: url("https://www.papeldeparede.etc.br/fotos/wp-content/uploads/Beatles3-1024x768.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* para a imagem do canto funcionar */
+  position: relative;
+  overflow: hidden;
+}
+
+/* cartão central */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 12px;
+  gap: 12px;
+  color: black;
+
+  /* para a imagem do canto funcionar */
+  position: relative;
+}
+
+/* campo de texto */
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  width: 220px;
+  outline: none;
+  position: relative;
+  z-index: 1;
+}
+
+/* botão normal */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+/* botão com imagem */
+.btn-imagem {
+  width: 160px;
+  height: 45px;
+  background-image: url("https://addons-media.operacdn.com/media/CACHE/images/themes/32/224732/1.0-rev1/images/5bb42b8f9e91be7b2a4b37804199051c/1f89eec27e31e0b5c1060ad3286d3fc7.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/* espaço da foto */
+.foto-box {
+  width: 300px;
+  height: 200px;
+  border: 2px dashed black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: white;
+  overflow: hidden;
+}
+
+/* imagem pequena no canto superior esquerdo */
+.corner-img {
+  position: absolute;
+  top: 12px;
+  right: 1280px;
+  width: 73px;
+  height: 86px;
+  object-fit: cover;
+  transform: rotate(-1deg);
+  z-index: 2;
+  pointer-events: none;
+}
